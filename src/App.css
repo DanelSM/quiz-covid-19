@@ -1,0 +1,17 @@
+body{
+    background: linear-gradient(90deg, rgb(13, 40, 165), rgb(94, 1, 94), rgb(61, 1, 29));
+    background-size: 200%;
+    background-clip: text;
+    animation: grafica 5s infinite alternate;
+
+    justify-content: center;
+
+}
+@keyframes grafica{
+0%{
+background-position: 0%;
+}
+100%{
+background-position: 100%;
+}
+}
